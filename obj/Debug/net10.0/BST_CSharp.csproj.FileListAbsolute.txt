@@ -1,0 +1,14 @@
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\bin\Debug\net10.0\BST_CSharp.exe
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\bin\Debug\net10.0\BST_CSharp.deps.json
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\bin\Debug\net10.0\BST_CSharp.runtimeconfig.json
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\bin\Debug\net10.0\BST_CSharp.dll
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\bin\Debug\net10.0\BST_CSharp.pdb
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\BST_CSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\BST_CSharp.AssemblyInfoInputs.cache
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\BST_CSharp.AssemblyInfo.cs
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\BST_CSharp.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\BST_CSharp.dll
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\refint\BST_CSharp.dll
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\BST_CSharp.pdb
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\BST_CSharp.genruntimeconfig.cache
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\obj\Debug\net10.0\ref\BST_CSharp.dll
