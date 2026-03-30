@@ -1,0 +1,14 @@
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\bin\Debug\net10.0\GrafosPractica.exe
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\bin\Debug\net10.0\GrafosPractica.deps.json
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\bin\Debug\net10.0\GrafosPractica.runtimeconfig.json
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\bin\Debug\net10.0\GrafosPractica.dll
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\bin\Debug\net10.0\GrafosPractica.pdb
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\GrafosPractica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\GrafosPractica.AssemblyInfoInputs.cache
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\GrafosPractica.AssemblyInfo.cs
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\GrafosPractica.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\GrafosPractica.dll
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\refint\GrafosPractica.dll
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\GrafosPractica.pdb
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\GrafosPractica.genruntimeconfig.cache
+C:\Users\User\Documents\UNIVERSIDAD ESTATAL AMAZÓNICA\Estructura de datos\BST_CSharp\GrafosPractica\obj\Debug\net10.0\ref\GrafosPractica.dll

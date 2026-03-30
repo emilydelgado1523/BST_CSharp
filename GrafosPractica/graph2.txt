@@ -1,0 +1,8 @@
+P-Q
+P-R
+Q-R
+Q-S
+R-S
+S-T
+T-U
+R-U
